@@ -1,69 +1,49 @@
-# React + TypeScript + Vite
+# 📝 Upliance Form Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Upliance Form Builder Logo](./assets/logo.png)
 
-Currently, two official plugins are available:
+A lightweight and customizable **form builder** built with **React + TypeScript + Vite**.  
+It allows users to **create, configure, and preview forms dynamically** with a clean UI and modular components.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Dynamic Form Creation** – Add and configure multiple form fields (Text, Number, Textarea, Select, Radio, Checkbox, Date).
+- **Real-time Preview** – See your form updates instantly while editing.
+- **Modular Components** – Each field type is isolated and reusable for easy maintenance.
+- **Save & Load** – Save form schemas locally and re-open them for editing.
+- **Export Schema** – Export form configuration as JSON for backend integration.
+- **Responsive UI** – Designed to work across desktop and mobile viewports.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## 🛠️ Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Frontend:** React (TypeScript)  
+- **Build Tool:** Vite  
+- **State Management:** Zustand *(or your chosen store)*  
+- **Styling:** CSS Modules  
+- **Linting:** ESLint + Prettier
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🖥️ Getting Started (local)
+
+1. Clone the repo:
+```bash
+git clone https://github.com/Gudiputisangeetha/upliance-form-builder.git
+cd upliance-form-builder
+
+Install dependencies:
+
+npm install
+
+
+Run dev server:
+
+npm run dev
+
+
+Open the app (Vite default) at http://localhost:5173.
+
